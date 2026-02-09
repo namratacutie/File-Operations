@@ -1,3 +1,5 @@
+# We can read data using .read() to read entire file and .readline() to read specific line at a time
+
 #Reading data using open method
 file = open("data.txt", "r")
 data = file.read()
