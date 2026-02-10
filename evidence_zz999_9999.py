@@ -14,4 +14,9 @@ def ReadData():
     except:
         print("Error reading the file")
 
+def SplitData(DataArray):
+    Red = []
+    Green = []
+    Blue = []
+
 ReadData()
